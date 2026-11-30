@@ -15,6 +15,21 @@
     "_translated": true
   },
   {
+    "id": "statement-1b0f09697b",
+    "date": "2026-11-26",
+    "region": "EU",
+    "source": "European Marine Observation and Data Network (EMODnet)",
+    "title": "Atelier de formare privind gestionarea datelor EMODnet Biology destinat furnizorilor de date din regiunea Mării Negre",
+    "summary": "EMODnet Biology a organizat un atelier de formare cu durată de trei zile, desfășurat în format fizic, pe tema gestionării datelor, în perioada 28-30 octombrie 2026, găzduit de Institutul Național de Cercetare și Dezvoltare Marină „Grigore Antipa” (NIMRD) din Constanța, România.",
+    "url": "https://emodnet.ec.europa.eu/en/emodnet-biology-data-management-training-workshop-black-sea-data-providers",
+    "kind": "official",
+    "reviewed": false,
+    "source_type": "institution",
+    "auto_published": true,
+    "_source_hash": "5485da3041460080c6e5430035e53034552086e84c9ab71bd6d7242f4e699900",
+    "_translated": true
+  },
+  {
     "id": "statement-6c998b89ab",
     "date": "2026-11-25",
     "region": "Bulgaria",
@@ -27,6 +42,21 @@
     "source_type": "institution",
     "auto_published": true,
     "_source_hash": "2fecb5562f46ac9dcf6b05b3a9aff4e37d9c9cd7eb985805179045e26409de38",
+    "_translated": true
+  },
+  {
+    "id": "statement-af8f6fb1b0",
+    "date": "2026-11-25",
+    "region": "EU",
+    "source": "maritime-forum.ec.europa.eu",
+    "title": "De la acțiuni locale la impact regional în regiunea Mării Negre: povești de succes din cadrul Programului Interreg NEXT pentru Bazinul Mării Negre",
+    "summary": "Programul Interreg NEXT pentru Bazinul Mării Negre consolidează cooperarea transfrontalieră și dezvoltarea durabilă în întreaga regiune. Cele cinci proiecte finanțate demonstrează modul în care acțiunile colaborative la nivel local generează rezultate concrete și au un impact regional mai amplu.",
+    "url": "https://maritime-forum.ec.europa.eu/local-action-regional-impact-black-sea-success-stories-interreg-next-black-sea-basin-programme_en",
+    "kind": "official",
+    "reviewed": false,
+    "source_type": "institution",
+    "auto_published": true,
+    "_source_hash": "4617ddc37b4b5123123eb5f436b053e53290fbbd4023863bfe69872c9004ba43",
     "_translated": true
   },
   {

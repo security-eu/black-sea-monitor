@@ -15,6 +15,21 @@
     "_translated": true
   },
   {
+    "id": "statement-1b0f09697b",
+    "date": "2026-11-26",
+    "region": "EU",
+    "source": "European Marine Observation and Data Network (EMODnet)",
+    "title": "Обучителен семинар на EMODnet Biology за управление на данни, предназначен за доставчиците на данни за Черно море",
+    "summary": "EMODnet Biology организира тридневен офлайн обучителен семинар по управление на данни от 28 до 30 октомври 2026 г., който се проведе в Националния институт за морски изследвания и развитие „Григоре Антипа“ (NIMRD) в Констанца, Румъния.",
+    "url": "https://emodnet.ec.europa.eu/en/emodnet-biology-data-management-training-workshop-black-sea-data-providers",
+    "kind": "official",
+    "reviewed": false,
+    "source_type": "institution",
+    "auto_published": true,
+    "_source_hash": "5485da3041460080c6e5430035e53034552086e84c9ab71bd6d7242f4e699900",
+    "_translated": true
+  },
+  {
     "id": "statement-6c998b89ab",
     "date": "2026-11-25",
     "region": "Bulgaria",
@@ -27,6 +42,21 @@
     "source_type": "institution",
     "auto_published": true,
     "_source_hash": "2fecb5562f46ac9dcf6b05b3a9aff4e37d9c9cd7eb985805179045e26409de38",
+    "_translated": true
+  },
+  {
+    "id": "statement-af8f6fb1b0",
+    "date": "2026-11-25",
+    "region": "EU",
+    "source": "maritime-forum.ec.europa.eu",
+    "title": "От местни инициативи до регионално въздействие в Черноморския басейн: Примери за успех от програмата „Interreg NEXT“ за Черноморския басейн",
+    "summary": "Програмата „Interreg NEXT“ за басейна на Черно море укрепва трансграничното сътрудничество и устойчивото развитие в целия регион. Петте финансирани проекта показват как съвместните действия на местно равнище дават осезаеми резултати и оказват по-широко регионално въздействие.",
+    "url": "https://maritime-forum.ec.europa.eu/local-action-regional-impact-black-sea-success-stories-interreg-next-black-sea-basin-programme_en",
+    "kind": "official",
+    "reviewed": false,
+    "source_type": "institution",
+    "auto_published": true,
+    "_source_hash": "4617ddc37b4b5123123eb5f436b053e53290fbbd4023863bfe69872c9004ba43",
     "_translated": true
   },
   {
