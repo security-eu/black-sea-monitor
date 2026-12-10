@@ -36,6 +36,35 @@
     "position_status": "approximate"
   },
   {
+    "id": "video-o-2026-11-17",
+    "vessel": "Video O",
+    "date": "2026-11-17",
+    "country": "Romania",
+    "category": "vessel_strike",
+    "event_kind": "incident",
+    "attribution_status": "undetermined",
+    "attribution": "unknown",
+    "attribution_details": "No responsible party has been established in the cited sources.",
+    "flag": "Not verified",
+    "type": "Merchant vessel",
+    "method": "Reported attack",
+    "summary": "VIDEO O navă lovită de o dronă în septembrie, în apele teritorale ale Ucrainei, a eșuat la Vadu",
+    "location": "Off Vadu",
+    "locationPrecision": "Approximate area off Vadu; not a verified strike coordinate",
+    "location_precision": "Approximate area off Vadu; not a verified strike coordinate",
+    "lat": 44.44,
+    "lon": 28.8,
+    "position_status": "approximate",
+    "reviewed": true,
+    "sources": [
+      {
+        "label": "digi24.ro",
+        "url": "https://www.digi24.ro/amphtml/stiri/actualitate/video-o-nava-lovita-de-o-drona-in-septembrie-in-apele-teritorale-ale-ucrainei-a-esuat-la-vadu-4040633"
+      }
+    ],
+    "review_issue": 2
+  },
+  {
     "id": "betul-8-2026",
     "vessel": "Betul 8",
     "date": "2026-11-16",
