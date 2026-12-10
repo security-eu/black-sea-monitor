@@ -188,6 +188,35 @@
     "review_issue": 4
   },
   {
+    "id": "e-inacceptabil-2026-11-15",
+    "vessel": "E Inacceptabil",
+    "date": "2026-11-15",
+    "country": "Romania",
+    "category": "vessel_strike",
+    "event_kind": "incident",
+    "attribution_status": "undetermined",
+    "attribution": "unknown",
+    "attribution_details": "No responsible party has been established in the cited sources.",
+    "flag": "Not verified",
+    "type": "Merchant vessel",
+    "method": "Reported attack",
+    "summary": "Luca Niculescu, reacție după ce alte trei nave au fost atacate în Marea Neagră: „E inacceptabil”",
+    "location": "Romania Black Sea area",
+    "locationPrecision": "Illustrative offshore marker for Romania; exact location not established",
+    "location_precision": "Illustrative offshore marker for Romania; exact location not established",
+    "lat": 44.4,
+    "lon": 29.6,
+    "position_status": "approximate",
+    "reviewed": true,
+    "sources": [
+      {
+        "label": "digi24.ro",
+        "url": "https://www.digi24.ro/stiri/luca-niculescu-reactie-dupa-ce-alte-trei-nave-au-fost-atacate-in-marea-neagra-e-inacceptabil-4037205"
+      }
+    ],
+    "review_issue": 53
+  },
+  {
     "id": "evia-petrol-v-2026",
     "vessel": "Evia Petrol V",
     "date": "2026-11-14",
