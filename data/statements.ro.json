@@ -1,5 +1,20 @@
 [
   {
+    "id": "statement-a10a6f51bf",
+    "date": "2026-12-07",
+    "region": "Bulgaria",
+    "source": "БТА",
+    "title": "Marea Neagră este un teatru de operațiuni militare, a declarat ministrul de externe Petrova pentru Euronews",
+    "summary": "",
+    "url": "https://www.bta.bg/en/news/1262783-black-sea-is-theatre-of-military-activity-foreign-minister-petrova-tells-eurone",
+    "kind": "news",
+    "reviewed": true,
+    "source_type": "press",
+    "review_issue": 79,
+    "_source_hash": "556c1eef78c1955c30c4cceb377a37b7b962309948c9a9c3c34d2a8a7f7859a8",
+    "_translated": true
+  },
+  {
     "id": "statement-d689273393",
     "date": "2026-11-27",
     "region": "EU",
