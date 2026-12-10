@@ -65,6 +65,35 @@
     "review_issue": 2
   },
   {
+    "id": "mariam-m-2026-11-17",
+    "vessel": "Mariam M",
+    "date": "2026-11-17",
+    "country": "Romania",
+    "category": "vessel_strike",
+    "event_kind": "incident",
+    "attribution_status": "undetermined",
+    "attribution": "unknown",
+    "attribution_details": "No responsible party has been established in the cited sources.",
+    "flag": "Not verified",
+    "type": "Merchant vessel",
+    "method": "Reported attack",
+    "summary": "Nava MARIAM M, lovită de drone, a eșuat între Vadu și Capu Midia",
+    "location": "Off Midia",
+    "locationPrecision": "Approximate area off Midia; not a verified strike coordinate",
+    "location_precision": "Approximate area off Midia; not a verified strike coordinate",
+    "lat": 44.33,
+    "lon": 28.75,
+    "position_status": "approximate",
+    "reviewed": true,
+    "sources": [
+      {
+        "label": "national.ro",
+        "url": "https://national.ro/dezvaluiri/investigatii/o-nava-lovita-de-drone-a-aparut-brusc-in-marea-neagra-dupa-doua-luni-arsvom-ceva-undeva-e-cam-putred/"
+      }
+    ],
+    "review_issue": 17
+  },
+  {
     "id": "betul-8-2026",
     "vessel": "Betul 8",
     "date": "2026-11-16",
