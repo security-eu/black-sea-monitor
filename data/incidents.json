@@ -101,6 +101,35 @@
     "position_status": "approximate"
   },
   {
+    "id": "arsvom-2026-11-16",
+    "vessel": "Arsvom",
+    "date": "2026-11-16",
+    "country": "Romania",
+    "category": "vessel_strike",
+    "event_kind": "incident",
+    "attribution_status": "undetermined",
+    "attribution": "unknown",
+    "attribution_details": "No responsible party has been established in the cited sources.",
+    "flag": "Not verified",
+    "type": "Merchant vessel",
+    "method": "Reported attack",
+    "summary": "Misiune ARSVOM în Marea Neagră, după ce o navă atacată de drone rusești a eșuat în apropiere de Vadu | AUDIO",
+    "location": "Off Vadu",
+    "locationPrecision": "Approximate area off Vadu; not a verified strike coordinate",
+    "location_precision": "Approximate area off Vadu; not a verified strike coordinate",
+    "lat": 44.44,
+    "lon": 28.8,
+    "position_status": "approximate",
+    "reviewed": true,
+    "sources": [
+      {
+        "label": "europafm.ro",
+        "url": "https://www.europafm.ro/misiune-arsvom-in-marea-neagra-dupa-ce-o-nava-atacata-de-drone-rusesti-a-esuat-in-apropiere-de-vadu/"
+      }
+    ],
+    "review_issue": 4
+  },
+  {
     "id": "evia-petrol-v-2026",
     "vessel": "Evia Petrol V",
     "date": "2026-11-14",
