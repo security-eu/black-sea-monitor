@@ -94,6 +94,35 @@
     "review_issue": 17
   },
   {
+    "id": "coremar-2026-11-17",
+    "vessel": "Coremar",
+    "date": "2026-11-17",
+    "country": "Romania",
+    "category": "vessel_strike",
+    "event_kind": "incident",
+    "attribution_status": "undetermined",
+    "attribution": "unknown",
+    "attribution_details": "No responsible party has been established in the cited sources.",
+    "flag": "Not verified",
+    "type": "Merchant vessel",
+    "method": "Reported attack",
+    "summary": "O navă lovită de o dronă a eșuat pe litoralul românesc. Intervine COREMAR",
+    "location": "Romania Black Sea area",
+    "locationPrecision": "Illustrative offshore marker for Romania; exact location not established",
+    "location_precision": "Illustrative offshore marker for Romania; exact location not established",
+    "lat": 44.4,
+    "lon": 29.6,
+    "position_status": "approximate",
+    "reviewed": true,
+    "sources": [
+      {
+        "label": "atacdeconstanta.com",
+        "url": "https://atacdeconstanta.com/o-nava-lovita-de-o-drona-a-esuat-pe-litoralul-romanesc-intervine-coremar/"
+      }
+    ],
+    "review_issue": 26
+  },
+  {
     "id": "betul-8-2026",
     "vessel": "Betul 8",
     "date": "2026-11-16",
