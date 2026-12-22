@@ -1,5 +1,20 @@
 [
   {
+    "id": "statement-1b7407dacf",
+    "date": "2026-12-22",
+    "region": "Romania",
+    "source": "Institutul European din România",
+    "title": "Conferința anuală a EIR: Agenda privind conectivitatea în regiunea extinsă a Mării Negre: provocări și oportunități regionale",
+    "summary": "",
+    "url": "https://ier.gov.ro/en/event/eir-annual-conference-connectivity-agenda-in-the-wider-black-sea-region-regional-challenges-and-opportunities/",
+    "kind": "official",
+    "reviewed": false,
+    "source_type": "institution",
+    "auto_published": true,
+    "_source_hash": "8d0f3c3aa74f00dfaca831c6ba8a7801e969e2dca102552b4c138d394e16a9ca",
+    "_translated": true
+  },
+  {
     "id": "statement-281d8b894b",
     "date": "2026-12-19",
     "region": "EU",
